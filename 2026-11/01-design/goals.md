@@ -1,0 +1,78 @@
+# Course goals and content map
+
+## Goal statement (as presented in the opening talk)
+
+Deepen the team leads' role concept and give them tools to lead with confidence and courage, focusing on developing and mentoring soldiers, learning processes, and making AI part of everyday work.
+
+Sub-goals:
+- **Openness** – a safe zone where people share real dilemmas
+- **Role concept**
+- **Commanding a team** – managing rather than drifting, developing soldiers, sharpening one's command concept
+- **The impact of AI** – leading a team in the AI era
+- **Looking inward** – feedback from inside and outside on how the center works and how teams are perceived
+- **Stronger ties across the team-lead layer**
+
+## Content mapped to goals ('מטרות' tab, 30.11)
+
+**Role concept**
+- The "I" (Goni, 2h)
+- What the environment needs (90 min)
+- Course commanders' role concept (staff, split, 1h)
+- 360 questionnaire (staff, split, 45 min)
+- Bridge to reality (staff, 1h)
+- Role-concept workshop
+
+**Team management**
+- Project management (3h)
+- WLB (command corner, 30 min)
+- Team vision (90 min)
+- The effective team (1h)
+- Diversity & inclusion
+- Managing under uncertainty (command corner, 45 min)
+- Commanding in the daily flood (command corner, 30 min)
+- Team building
+
+**Learning culture**
+- Learning culture (Atia via Shir, 1h45)
+
+**AI**
+- AI for team productivity (Tomi, 90 min)
+- Managing better with AI: brainstorming, scaling management, automating tasks (Tomi, 90 min)
+- How AI changes my management (Itai Bar-Virin, 1h)
+
+**Courage to command**
+- Mentoring & soldier development (Karvitz, with Itamar on formats, 2h, stations of 30 min)
+- Difficult conversations (90 min)
+- Red lines (command corner, 30 min)
+
+**Service orientation**
+- Partnerships (Nofar via Shir, plus staff processing, 90 min)
+- Relay race / 80 from the outside (Avishai, 1h + 30 min processing)
+- 80 from the inside and outside (Adiel, 40 min)
+
+**Other**
+- Leading change (Koren, 90 min)
+- Resilience
+- Branch head talk (Karvitz with Noy, 1h)
+- Team-building evening (3h, extra)
+- Center genealogy (Shuki, 1h)
+- Chief officer talk (Shir, 1h)
+- Ra'anim talk (1h)
+- Section heads talk (Raviv, 90 min)
+
+**Content that existed but won't be included:** personal stage, Moshe Katan, Hadar Yaakobi, Fraji
+
+**Classic course frame:**
+- Ice-breaker
+- Introductions
+- Expectations
+- Opening talk
+- Daily command corner
+- "The mailman" (הדוור)
+- Course summary
+- Ceremony
+
+## Gaps found in the mapping (19.11)
+
+- Team management was underweighted, even though it's the core of the course.
+- Giving feedback was missing entirely. It later entered as station 3 of the mentoring session.
