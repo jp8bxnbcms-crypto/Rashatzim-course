@@ -10,54 +10,45 @@ Source: the group B daily forms ("קורס רש"צים 2026 - קבוצת רבי�
 2. **Role concept – Miki** – 5.5 / 5.5 (n=10)
 3. **Role concept – Raviv** – 5.4 / 5.6 (n=10)
 4. **The "I" (Goni)** – 4.8 / 4.7 (n=10)
-5. **Opening talk** – 4.38 / 4.12 (n=8; 3 weren't there). One respondent scored it 2/2 but wrote only about the AWS talk (see below). Without them it's 4.71 / 4.43, still last.
+5. **Opening talk** – 4.38 / 4.12 (n=8; 3 weren't there). One respondent scored it 2/2 but wrote only about the AWS talk, which had no item of its own in the form. Without that score it's 4.71 / 4.43, still last.
 
 **Day-level:** comfort sharing 5.82, clarity of the link to course goals 5.91.
 
 **One outlier:** one respondent scored everything 2–4 (comfort 4, clarity 2). Their comment on The "I": couldn't connect to it and didn't understand the method. They wrote that the session covered how section heads and soldiers see team leads and how the two views differ, but they couldn't tell what to do with that. Without this respondent, every session moves up 0.2–0.35.
 
-### What to keep
+### Recurring themes (2+ respondents)
 
-- **360 at the very start of the course.** Several people said this independently ("a correct decision to do it at the beginning").
-- **Section heads coming in person** to go through the 360 with their team leads: "shows seriousness and investment".
-- **Goni's tip** to write down what you expect before reading the results.
-- **Two different command concepts on the same day.** The contrast between Raviv's and Miki's was called "an excellent method". Hearing how each one *got* to his concept, not just the end result, was valued.
-- **Miki's session:** authenticity, the pre-army academy and literature parts, and practical examples.
-- **Paired sharing** in The "I".
-- **Comfort sharing scored high (5.82)** on the first day. The safe-space framing landed.
+Only themes raised by two or more respondents count as lessons. Each line shows how many raised it.
 
-### What to improve
+**Keep**
+- **360 at the very start of the course** (3). "A correct decision to do it at the beginning."
+- **Section heads coming in person** for the 360 (2). It "shows seriousness and investment".
+- **Two different command concepts on the same day** (3). The contrast between the two, and hearing how each commander *got* to his concept, not just the result.
+- **Practical examples in the role-concept talks** (2, both about Miki's session)
 
-- **Opening talk:** what trainees mostly got from it was the schedule.
-- **The AWS talk had no item in the form.** One respondent put their AWS comment ("nice to get to know the place, but unclear what AWS's work has to do with our course") and a 2/2 score under the opening talk. Next time, give every slot its own form item, including host-site talks.
-- **Send logistics before day 1.** Give the schedule and admin at the team-building day, so people arrive prepared.
-- **The "I" needs more time and more focus:**
-  - Bring your old command concept (from officers' course) in advance, or print it, and spend real time rewriting it.
-  - Make it less diffuse and leave people with concrete points to take away.
-  - *Quote:* "rewriting it was the meaningful part; homework doesn't create learning, so give it shared time."
-- **Role concepts need more practice.** Show what the routines actually look like, for example a formal mentoring conversation, and how the concept is applied day to day. People also wanted more of the formative stories.
-- **360:**
-  - Give personal reading time before the commander arrives. One person found it too long overall; another found the time with the commander too short.
-  - Peers and partners got questions that don't fit them, so match the questions to the respondent.
-  - Some soldiers left answers blank. The section head should check the answers early and ask for fixes.
-  - Teach soldiers how to fill it in.
-  - If a trainee's commander can't come, send someone from their branch who knows them.
-  - Close with: "is this what you expected, how do you feel about it, what are your action items?"
-- **Miki's deck:** more images and colour.
+**Improve**
+- **The "I": more time to rewrite your own concept, and bring the old one** (5). This is the strongest theme of the day:
+  - bring your officers'-course concept in advance, or print it
+  - extend the time
+  - treat the rewriting as the core, not homework
+- **Role concepts: show the routines, not only the principles** (3). For example, what a formal mentoring conversation looks like and how the concept is run day to day. Raised for both Raviv's and Miki's sessions.
+- **The opening talk was mostly the schedule** (2). Low added value beyond logistics.
+- **360 answer quality from soldiers** (2). Some left items blank, and one person suggested briefing soldiers on how to fill it in.
 
-### What trainees want more of (topics)
+**Topics trainees want more of**
+- Open discussion between team leads on command situations and different command concepts (3)
+- Partnerships and cooperation across the center, getting partners on board, "the relay race" (2)
 
-- An open discussion space between team leads on different topics, and command situations
-- Removing blockers, cooperation across the center, the "relay race"
-- Getting partners on board, working agile better
-- Responsibility for soldiers, developing and challenging them
+**One thing I'm taking to my team tomorrow**
+- Let soldiers fail, and don't soften everything (3)
+- Personal development tracks per soldier (2)
 
-### "One thing I'm taking to my team tomorrow"
+### Single mentions (not lessons; kept for reference)
 
-The recurring themes:
-- Let soldiers fail and don't soften everything (3 people)
-- Start personal development tracks per soldier (2)
-- Say feedback out loud and clearly
-- Keep scheduled 1:1s at their scheduled time. *Learned from the 360:* soldiers do care when it moves.
-- Share the vision and future tasks
-- Make sure my red lines are known
+- Send schedule and admin before day 1.
+- 360: personal reading time before the commander arrives. On timing, one person found 360 too long and another found the time with the commander too short.
+- 360: match questions to the respondent (peers vs soldiers).
+- 360: if the commander can't come, bring someone from the branch who knows the trainee.
+- 360: close with "is this what you expected, and what are your action items?"
+- Miki's deck: more images and colour.
+- Other take-home items: say feedback out loud and clearly, keep 1:1s at their scheduled time, share the vision, make sure red lines are known.
