@@ -8,12 +8,12 @@ Missing links are marked `TBD`. Please send them.
 - **Opening talk** (Miki & Raviv): [pptx](https://drive.google.com/file/d/1a-B9ZIR-8NUuEQPb5RgZGm_V0rTUOpT8/view) · [pdf](https://drive.google.com/file/d/1ttZfD7T7mFjCm5IOeYa84XYCS3Ed77pa/view). Group A's version: [pptx](https://drive.google.com/file/d/1tg6F8Zo7u61ntFcf3J6s-Vnmw5O44KLo/view)
 - **The "I"** (Goni): TBD
 - **Role concept – Raviv**: [pptx](https://drive.google.com/file/d/1X2fXx9ILfEhlqkWap9RgoaOWSuTldx95/view) · [pdf](https://drive.google.com/file/d/1iiYM_TInPTLWE5_jfzXpf5A-FZkL4o0X/view)
-- **Role concept – Miki**: TBD (final version). [Working draft](https://claude.ai/artifact/9id6Sx3KVze8FubHwp97tu)
-- **360 questionnaire**: [form](https://docs.google.com/forms/d/1XSE5DJE-4A_iQCrOstvQBprPNiSqOuCcwEvgtwsryqc/edit). Individual answers are not stored here.
+- **Role concept – Miki**: TBD (final version). [Working draft](https://claude.ai/artifact/9id6Sx3KVze8FubHwp97tu). Staff note: next time, define whether commanders present a *role* concept or a *command* concept → [staff notes](../05-feedback/staff-notes.md#day-1--sun-2911-miki)
+- **360 questionnaire**: [form](https://docs.google.com/forms/d/1XSE5DJE-4A_iQCrOstvQBprPNiSqOuCcwEvgtwsryqc/edit). Individual answers are not stored here. Staff note: fast finishers sat idle; consider a parallel task or moving it to the morning of day 2 → [staff notes](../05-feedback/staff-notes.md#day-1--sun-2911-miki)
 
 ## Mon 30.11
-- **Center genealogy** (Shuki): TBD
-- **Branch head talk** (Karvitz with Noy): TBD
+- **Center genealogy** (Shuki): TBD. Staff note: very good, plan 90 min → [staff notes](../05-feedback/staff-notes.md#day-2--mon-3011-miki-before-the-trainee-feedback)
+- **Branch head talk** (Karvitz with Noy): TBD. Staff note: a bit high-level; collect questions in advance → [staff notes](../05-feedback/staff-notes.md#day-2--mon-3011-miki-before-the-trainee-feedback)
 - **Time-management workshop** (Ezran): TBD
 - **Chief officer talk** (Shir): TBD
 - **Leading change** (Koren): TBD
