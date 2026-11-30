@@ -18,11 +18,11 @@ Links: [control file](https://docs.google.com/spreadsheets/d/1ryOqrpzQEM0Bdj-rpX
 - **01-design** – [goals](01-design/goals.md), [content pool](01-design/content-pool.md), [previous cohort input](01-design/previous-cohort-input.md), [principles](01-design/principles.md)
 - **02-schedule** – [slot decisions](02-schedule/slot-decisions.md), [balance](02-schedule/balance.md), [group B week](02-schedule/schedule-group-b.md), [snapshots](02-schedule/snapshots/), [prep tasks](02-schedule/prep-tasks.md)
 - **03-sessions** – [session list with links](03-sessions/README.md)
-- **04-process** – [timeline](04-process/timeline.md), [conversations](04-process/conversations.md)
+- **04-process** – [timeline](04-process/timeline.md), [control file evolution](04-process/control-file-evolution.md), [conversations](04-process/conversations.md)
 - **05-feedback** – [survey template](05-feedback/survey-template.md), raw exports, analysis
 
 ## Open items
 
-- **❓ markers:** all resolved as of 30.11.
+- **Open ❓:** why service orientation was kept ([goals](01-design/goals.md#how-the-goals-were-shaped)); whether the control-file evolution is accurate ([control-file-evolution](04-process/control-file-evolution.md)).
 - **Links to session material:** see the `TBD` entries in [03-sessions](03-sessions/README.md).
 - **Daily feedback exports** for group B.

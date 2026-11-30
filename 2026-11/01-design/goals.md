@@ -72,6 +72,24 @@ Sub-goals:
 - Course summary
 - Ceremony
 
+## How the goals were shaped
+
+The top-level goal statement was **not** touched. The work was on the **sub-goals**, the categories that content gets mapped to. Done mainly on 19.11 and 24.11 ([conversations](../04-process/conversations.md)).
+
+**The big debates:**
+- **Is AI a goal or a means?** *Decided: a goal in its own right*, not just a tool serving the other goals. You can see it in the sheet (AI has its own category with three sessions), but the decision itself was never written down until now. The 24.11 review flagged the cost: AI held about 4h, more than the course's core (team management, about 1h45). The suggestion to merge the AI sessions to free time for team management wasn't taken.
+- **Does service orientation (שירותיות) get in?** *Outcome: in.* It's a category in the goals tab, holding Partnerships and the two "Working with 80" sessions. ❓ Why it was kept.
+
+**Restructuring of the categories:**
+- **"Content that existed but won't be included"** was added, so dropped items stay visible instead of disappearing.
+- **"Classic course frame"** was added for the scaffolding (ice-breaker, opening, summary, ceremony), and the daily command corner moved into it.
+- **"Other"** was added for talks that serve the course but no single goal (chief officer, ra'anim, section heads, branch head).
+- **"Focus groups"** were left unmapped, since they happen before the course.
+
+**Status colours in the goals tab:** yellow = confirmed, light blue = undecided, white = unlikely.
+
+**Two vocabularies:** the sub-goals presented to trainees in the opening talk (openness, role concept, commanding a team, AI, looking inward, team-lead ties) aren't the same list as the goals-tab categories. The categories are a planning tool; the opening-talk list is the message to trainees.
+
 ## Gaps found in the mapping (19.11)
 
 - Team management was underweighted, even though it's the core of the course.
