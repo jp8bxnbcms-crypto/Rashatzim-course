@@ -99,7 +99,7 @@ This is the core record of how the schedule was built. It goes day by day throug
 ## Considered, never scheduled
 
 From the content pool ([../01-design/content-pool.md](../01-design/content-pool.md)) and the goals tab:
-- **Out on purpose** (category "content that existed but won't be included"): personal stage (במה אישית), Moshe Katan – leadership, Hadar Yaakobi, Fraji – "My first marathon". These were low-rated or off-target in the previous cohort.
+- **Out on purpose** (category "content that existed but won't be included"): personal stage (במה אישית), Moshe Katan – leadership, Hadar Yaakobi, Fraji – "My first marathon". Reasons per item are in [previous-cohort-input](../01-design/previous-cohort-input.md#why-previous-cohort-sessions-were-dropped).
 - **In the goals tab, but never got a slot:**
   - Project management workshop (3h)
   - Team vision (90 min)
