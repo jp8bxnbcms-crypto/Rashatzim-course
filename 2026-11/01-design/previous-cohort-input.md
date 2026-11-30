@@ -27,9 +27,10 @@ Four daily feedback surveys from 7–10.9.2025 were analysed with Claude on 15.1
 
 **Lesson:** a speaker who rates high can still be dropped if they don't serve the course goals. Score alone shouldn't decide.
 
-## Other likely effects
+## Not driven by the previous feedback
 
-These are inferred, not confirmed:
-- Two fully independent small groups
-- "Practical workshops" added as a course building block
-- A quality-check step for every external speaker
+*Stated by Miki, 30.11.* These were staff choices from the start, not conclusions from the Sep 2025 feedback:
+
+- **Two independent groups.** Many team leads had never done the course. The dilemma was running several separate cohorts versus one big run, and the staff chose one run. With about 30 trainees in a single cohort, every small-group session had to be doubled and run separately: 30 is too many for a workshop.
+- **Practical workshops** were obvious to the staff.
+- **A quality check for every external speaker** was obvious to Miki.
