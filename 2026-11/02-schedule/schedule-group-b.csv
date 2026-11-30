@@ -1,0 +1,63 @@
+day,start,end,audience,session,who
+Sun 29.11,09:00,09:30,shared,Talk with AWS (host),
+Sun 29.11,09:30,10:15,B,Opening talk,course staff
+Sun 29.11,10:15,10:30,shared,Break,
+Sun 29.11,10:30,12:30,B,"The ""I"" (ה""אני"")",Goni
+Sun 29.11,12:30,13:30,B,Lunch,
+Sun 29.11,13:30,14:15,B,Course commander's role concept,Raviv
+Sun 29.11,14:15,14:30,B,Break,
+Sun 29.11,14:30,14:45,B,360 questionnaire – intro,
+Sun 29.11,14:45,15:45,B,360 questionnaire – processing with commander,
+Sun 29.11,15:45,16:15,B,360 – buffer,
+Sun 29.11,16:15,16:30,B,Break,
+Sun 29.11,16:30,17:15,B,Course commander's role concept,Miki
+Sun 29.11,17:15,17:30,shared,Break,
+Sun 29.11,17:30,18:00,shared,Day summary,
+Mon 30.11,09:00,09:45,shared,Center genealogy,Raviv (Shuki)
+Mon 30.11,09:45,10:00,shared,Break,
+Mon 30.11,10:00,11:00,shared,"Branch head (רח""ט) talk",Karvitz with Noy
+Mon 30.11,11:00,11:15,shared,Break,
+Mon 30.11,11:15,12:45,B,Time-management workshop (Ezran),
+Mon 30.11,12:45,13:30,shared,Lunch (45 min),
+Mon 30.11,13:30,15:00,shared,"Chief officer (מפמ""ר) talk",Shir
+Mon 30.11,15:00,15:30,shared,Break,
+Mon 30.11,15:30,17:00,shared,Taking part in / leading change,Miki (Koren)
+Mon 30.11,17:00,17:15,shared,Break,
+Mon 30.11,17:15,18:00,B,WLB & balance (daily command corner),staff
+Mon 30.11,18:00,18:30,shared,Day summary,
+Tue 1.12,09:00,09:15,shared,Day opening,
+Tue 1.12,09:15,09:30,shared,Alignment before the AI days,
+Tue 1.12,09:30,11:00,shared,"Section heads (רמ""דים) talk",Raviv
+Tue 1.12,11:00,11:15,shared,Break,
+Tue 1.12,11:15,12:15,B,Mentoring & soldier development (part 1),Karvitz
+Tue 1.12,12:15,13:15,B,Lunch,
+Tue 1.12,13:15,14:15,B,Mentoring & soldier development (part 2),Karvitz
+Tue 1.12,14:15,14:45,B,Red lines (daily command corner),
+Tue 1.12,14:45,15:00,B,Break,
+Tue 1.12,15:45,16:00,B,Break,
+Tue 1.12,16:00,17:00,shared,Postmortem lecture,Noam Lichtblau
+Tue 1.12,17:00,17:45,B,Postmortem – processing (45 min),staff
+Tue 1.12,17:45,18:15,shared,Day summary,
+Tue 1.12,evening,,shared,"Team-building evening (extra, ~3h)",each staff picks 2 trainee leads
+Wed 2.12,09:00,09:15,shared,Day opening,
+Wed 2.12,09:15,10:15,shared,Working with 80 – from the outside,Miki (Avishai Kitron)
+Wed 2.12,10:15,11:45,B,AI for team productivity (incl. short break),Miki (Tomi)
+Wed 2.12,11:45,13:15,B,Lunch + AI practice 1,Miki (Tomi)
+Wed 2.12,13:15,14:15,B,Managing better with AI,Miki (Tomi)
+Wed 2.12,14:15,15:00,B,AI practice 2,Miki (Tomi)
+Wed 2.12,15:00,15:15,shared,Break,
+Wed 2.12,15:15,16:15,B,Commanding in the daily flood (daily command corner),staff
+Wed 2.12,16:15,16:30,shared,Break,
+Wed 2.12,16:30,17:30,B,Working with 80 – from the inside,Miki (Adiel Cohen)
+Wed 2.12,17:30,18:15,B,Working with 80 – processing (45 min),staff
+Wed 2.12,18:15,18:45,shared,Day summary,
+Thu 3.12,09:00,09:15,shared,Day opening,
+Thu 3.12,10:15,11:00,B,Managing under uncertainty (daily command corner),staff
+Thu 3.12,11:00,11:15,shared,Break,
+Thu 3.12,11:15,12:15,B,"""The Clock""",staff
+Thu 3.12,12:15,13:15,shared,Lunch,
+Thu 3.12,13:15,14:15,shared,Bridge to reality,staff
+Thu 3.12,14:15,14:30,shared,Break,
+Thu 3.12,14:30,16:00,B,Course summary,staff
+Thu 3.12,16:00,16:30,shared,Day summary,
+Thu 3.12,17:15,18:15,shared,How AI changes my management,Miki (Itai Bar-Virin) / (currently NOT happening)
