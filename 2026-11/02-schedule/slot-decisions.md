@@ -31,8 +31,8 @@ This is the core record of how the schedule was built. It goes day by day throug
 ## Mon 30.11
 
 - **09:00 Center genealogy (Shuki)** `[shared, 45 min]`. Added as new content on 24.11; it hadn't been in the first content pool. First at Mon 14:00, later locked 09:15–10:15. On 29.11 it was cut to 45 min and moved to 09:00 to make room for the branch head's talk. *Constraint.*
-- **10:00 Branch head talk (Karvitz with Noy)** `[shared]`. Sat on Thu 09:15 almost all along, and in the calendar it had wrongly landed on Wed at lunch. Moved to Monday on 29.11. ❓ Why: Noy's availability?
-- **11:15 Time-management workshop (Ezran)** `[B only]`. Added late (28–29.11), and the title was fixed to "סדנת ניהול זמן". Shortened to fit the branch head's talk. Group A's grid is deliberately empty at this time ("leave group A completely free"). In the previous cohort Ezran ran "Start with why". ❓ Why only group B, and what did group A do instead?
+- **10:00 Branch head talk (Karvitz with Noy)** `[shared]`. Sat on Thu 09:15 almost all along, and in the calendar it had wrongly landed on Wed at lunch. Moved to Monday on 29.11. *Stated:* time constraints.
+- **11:15 Time-management workshop (Ezran)** `[B only]`. Added late (28–29.11), and the title was fixed to "סדנת ניהול זמן". Shortened to fit the branch head's talk. Group A's grid is deliberately empty at this time ("leave group A completely free"). In the previous cohort Ezran ran "Start with why". *Stated:* it's a workshop, so it needs one group at a time. Miki and Raviv wanted it for B, and Ezran didn't have time to run it twice. ❓ What did group A do in that slot?
 - **13:30 Chief officer (מפמ"ר) talk (Shir)** `[shared, 90 min]`. Was 1h, later "maybe another half hour of מפמ"ר" was added, and it ended up 90 min. It began on Mon 09:15 and in the calendar collided with lunch (deleted on 29.11). Locked externally.
 - **15:30 Taking part in / leading change (Koren)** `[shared, locked]`. Moved the most of any slot:
   1. Tue 15:15
@@ -57,7 +57,7 @@ This is the core record of how the schedule was built. It goes day by day throug
 - **11:15–14:15 Mentoring (Karvitz), parts 1+2** `[B]`. Started at Mon 11:00–13:00 for everyone. When Tomi's workshop was split across Tue (A) and Wed (B), mentoring became the parallel track: B gets it on Tuesday while A is with Tomi, and A gets it on Wednesday. It's four 30-min stations, as Karvitz designed. Side effect: on each of those days Karvitz is away from his own group.
 - **14:15 Red lines** `[B]`. Moved Wed → split day. In group A it had no owner for a long time.
 - **15:00–15:45 gap** `[B]`. Group A has AI practice 2 here. Commanding in the daily flood sat in this slot for B and moved to Wednesday. ❓ Was the gap filled on the day?
-- **16:00 Postmortem lecture (Noam Lichtblau) + 17:00 processing** `[shared + split]`. Added on 29.11. A 45-min split processing slot was added after it, and that cost a break: group A sits from 14:15 to 18:15 without one. Adding it displaced Koren from Tuesday.
+- **16:00 Postmortem lecture (Noam Lichtblau) + 17:00 processing** `[shared + split]`. Added on 29.11 as the replacement for Learning culture (Atia). A 45-min split processing slot was added after it, and that cost a break: group A sits from 14:15 to 18:15 without one. Adding it displaced Koren from Tuesday.
 - **Evening: team-building** `[shared, 18:00–22:00]`. Outside official hours. Each staff picks 2 trainees to lead it. *Stated:* "a game with AI, not just a bar".
 - **How AI changes my management (Itai Bar-Virin):**
   1. Tue 09:15
@@ -67,12 +67,12 @@ This is the core record of how the schedule was built. It goes day by day throug
   5. Wed 17:45
   6. Thu evening, where it's marked "currently NOT happening"
 
-  Itai is also a trainee in group B. ❓ Why was it cancelled?
+  Itai is also a trainee in group B. *Stated:* cancelled for lack of time.
 
 ## Wed 2.12
 
 - **09:15 Working with 80 – from the outside (Avishai Kitron)** `[shared, locked]`. Began as "Relay race" with Zisko or Avishai, and Avishai was chosen. Moved Wed 11:15 → Wed 15:15 → Wed 09:15. It was 1h shared plus 30 min split processing; later the processing was merged with Adiel's.
-- **10:15–15:00 Tomi – AI workshop** `[B]`. Planned as three shared sessions on Tuesday, then split so each group gets it on a different day (A Tue, B Wed). On 25.11 two structures were offered to Tomi, starting at 10:15 or at 11:00. The grid uses the 10:15 one: theory, lunch with practice, theory, practice. ❓ Why split it? Presumably a smaller group for hands-on work.
+- **10:15–15:00 Tomi – AI workshop** `[B]`. Planned as three shared sessions on Tuesday, then split so each group gets it on a different day (A Tue, B Wed). On 25.11 two structures were offered to Tomi, starting at 10:15 or at 11:00. The grid uses the 10:15 one: theory, lunch with practice, theory, practice. *Stated:* it's a workshop, intimate content for one group at a time.
 - **15:15 Commanding in the daily flood** `[B]`. Moved from Mon 10:15 → Tue 15:00 → here.
 - **16:30 Working with 80 – from the inside (Adiel)** `[B]`. Was 40 min shared. Moved Wed 13:45 → Thu 11:15 → Wed 16:15–17:00. On 29.11 Miki asked to bring it forward: 15-min break, 45 min of Adiel, 45 min of processing. In the final grid it runs separately per group (A 15:15, B 16:30).
 - **17:30 Working with 80 – processing** `[B]`. One processing session for both 80 talks: "what's our responsibility in the experience", linked back to the relay-race idea. It moved to Thursday at some point, then came back.
@@ -92,8 +92,8 @@ This is the core record of how the schedule was built. It goes day by day throug
 
 ## Dropped: planned and scheduled, then removed
 
-- **Learning culture in the IAF (Atia, via Shir)** – 1h45. It moved Wed morning → Mon morning → Mon 17:00, and was dropped on 29.11. Group A's processing session for it went too, to free time for Ezran. ❓ Why was it dropped?
-- **Partnerships (Nofar, via Shir)** – 90 min plus staff processing. Moved Mon 15:15 → Wed 16:30, then dropped. The processing slot was offered to Koren. ❓ Why?
+- **Learning culture in the IAF (Atia, via Shir)** – 1h45. It moved Wed morning → Mon morning → Mon 17:00, and was dropped on 29.11. Group A's processing session for it went too, to free time for Ezran. *Stated:* **replaced by the postmortem lecture**, because per feedback Atia's talk was somewhat disconnected from what team leads need.
+- **Partnerships (Nofar, via Shir)** – 90 min plus staff processing. Moved Mon 15:15 → Wed 16:30, then dropped. The processing slot was offered to Koren. *Stated:* Nofar couldn't make it.
 - **Course commanders' buffer** – a split slot that ran parallel to Tomi. Dropped when mentoring took that role.
 
 ## Considered, never scheduled
@@ -120,4 +120,6 @@ From the content pool ([../01-design/content-pool.md](../01-design/content-pool.
 
 - **Late locks win.** External speakers locked in during the last 72 hours (Noam, Ezran, AWS, the branch head) displaced internal staff content every time. The daily command corners were the shock absorbers.
 - **The two-hour rule needs slack.** Two late additions in a row broke it. For example, group A sat 4 hours straight on Tuesday afternoon.
+- **Workshops split, talks don't.** Ezran and Tomi were both run per group because they're workshops. When the speaker had time for only one run (Ezran), one group got it and the other didn't.
+- **Last-minute drops came from speaker availability (Nofar) and time pressure (Itai, branch head).** Content fit was the reason only once (Atia). Have a backup plan for every external slot.
 - **The mirrored-days design works, at a cost.** Splitting Tomi across two days kept the AI workshop small. But it tied Karvitz to the other group on both days, and left 30–45 min gaps where the parallel track was shorter than the workshop.
