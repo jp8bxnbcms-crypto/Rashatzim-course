@@ -9,6 +9,6 @@
 - **25.11** – Two structures offered to Tomi
 - **28.11** – Group B opening talk finalised. Lesson plans uploaded to Drive.
 - **29.11 (day 1)** – Many late changes: AWS talk, Ezran, the branch head talk moved to Monday, Koren moved to Monday, postmortem added, learning culture and partnerships dropped. Everything locked moved to the calendar. Daily survey built. → [slot-decisions](../02-schedule/slot-decisions.md)
-- **30.11 (day 2)** – This repo created. First schedule snapshot.
-- **1–3.12** – TBD
+- **End of day 1** – This repo created. It covers preparation and day 1, and includes a snapshot of the plan for days 2–5.
+- **30.11–3.12** – Added one day at a time, after each day's feedback.
 - **After 3.12** – Feedback → [05-feedback](../05-feedback/)

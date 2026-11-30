@@ -2,6 +2,8 @@
 
 **29.11–3.12.2026**, hosted at AWS. Two independent groups: A (Shir & Karvitz) and **B (Miki & Raviv)**, with Goni coordinating. This record is written from group B's point of view. Group B had 14 trainees.
 
+**Scope so far:** preparation through the end of day 1 (29.11). The 30.11 schedule snapshot is the plan for days 2–5 as it stood at the end of day 1. Each later day is added after its feedback comes in: one PR per day, with feedback, schedule changes and the day's lessons.
+
 Links: [control file](https://docs.google.com/spreadsheets/d/1ryOqrpzQEM0Bdj-rpXWsw7PJ8r2XGmUYAFqiD4hzIVo/edit) · [Drive folder](https://drive.google.com/drive/folders/1_Uou5tTCbJWROq10cL0hx8lOPbSGivtS) · calendar "קורס רש"צים 2026"
 
 ## What the next course team should take from this
