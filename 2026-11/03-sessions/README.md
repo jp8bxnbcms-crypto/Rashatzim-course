@@ -6,9 +6,9 @@ Missing links are marked `TBD`. Please send them.
 
 ## Sun 29.11
 - **Opening talk** (Miki & Raviv): [pptx](https://drive.google.com/file/d/1a-B9ZIR-8NUuEQPb5RgZGm_V0rTUOpT8/view) · [pdf](https://drive.google.com/file/d/1ttZfD7T7mFjCm5IOeYa84XYCS3Ed77pa/view). Group A's version: [pptx](https://drive.google.com/file/d/1tg6F8Zo7u61ntFcf3J6s-Vnmw5O44KLo/view)
-- **The "I"** (Goni): TBD – Drive folder coming from Miki
+- **The "I"** (Goni): TBD – not in the course folder yet
 - **Role concept – Raviv**: [pptx](https://drive.google.com/file/d/1X2fXx9ILfEhlqkWap9RgoaOWSuTldx95/view) · [pdf](https://drive.google.com/file/d/1iiYM_TInPTLWE5_jfzXpf5A-FZkL4o0X/view)
-- **Role concept – Miki** (command concept): [pptx](https://drive.google.com/file/d/1OzlXY6Rb5Yw-eJr_pxPld1mWB2kckYV7/view). Staff note: next time, define whether commanders present a *role* concept or a *command* concept → [staff notes](../05-feedback/staff-notes.md#day-1--sun-2911-miki)
+- **Role concept – Miki** (command concept): [pptx](https://drive.google.com/file/d/1LjnQfZpOJu65vwZ1gjUTwylY9dBem2kh/view) (in the course folder, under staff role concepts). Staff note: next time, define whether commanders present a *role* concept or a *command* concept → [staff notes](../05-feedback/staff-notes.md#day-1--sun-2911-miki)
 - **360 questionnaire**: [form](https://docs.google.com/forms/d/1XSE5DJE-4A_iQCrOstvQBprPNiSqOuCcwEvgtwsryqc/edit). Individual answers are not stored here. Staff note: fast finishers sat idle; consider a parallel task or moving it to the morning of day 2 → [staff notes](../05-feedback/staff-notes.md#day-1--sun-2911-miki)
 
 ## Mon 30.11
