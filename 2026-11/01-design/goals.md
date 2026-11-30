@@ -2,6 +2,8 @@
 
 ## Goal statement (as presented in the opening talk)
 
+The goals were drafted in Goni's doc [מטרות הקורס](https://docs.google.com/document/d/1wXu_G5q92PiliX_-XSVWrma7EZwDsslqBce7V95fv-I/edit) on 18.11.
+
 Deepen the team leads' role concept and give them tools to lead with confidence and courage, focusing on developing and mentoring soldiers, learning processes, and making AI part of everyday work.
 
 Sub-goals:

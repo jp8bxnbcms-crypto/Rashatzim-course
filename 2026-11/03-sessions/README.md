@@ -14,15 +14,15 @@ Missing links are marked `TBD`. Please send them.
 ## Mon 30.11
 - **Center genealogy** (Shuki): TBD. Staff note: very good, plan 90 min → [staff notes](../05-feedback/staff-notes.md#day-2--mon-3011-miki-before-the-trainee-feedback)
 - **Branch head talk** (Karvitz with Noy): TBD. Staff note: a bit high-level; collect questions in advance → [staff notes](../05-feedback/staff-notes.md#day-2--mon-3011-miki-before-the-trainee-feedback)
-- **Time-management workshop** (Ezran): TBD
+- **Time-management workshop** (Ezran): TBD – not shared yet
 - **Chief officer talk** (Shir): TBD
-- **Leading change** (Koren): TBD
-- **WLB** (staff): TBD. Group A's lesson-plan folder: [WLB](https://drive.google.com/drive/folders/1P3O5uYe1CNjgerNa3njVK3Oid4dlDS6G)
+- **Leading change** (Koren): [slides](https://docs.google.com/presentation/d/11R5AYmpMJ28iU9j-TOu2yO6rLj6aXjAKun1yv8_Viv4/edit) (a copy in the course folder)
+- **WLB** (staff): group B session plan by Raviv: [doc](https://docs.google.com/document/d/16jmnhsNBQCuSCrDv7s_V-zfveBxBCd-zSX8BGRuZyYM/edit). Group A's lesson-plan folder: [WLB](https://drive.google.com/drive/folders/1P3O5uYe1CNjgerNa3njVK3Oid4dlDS6G)
 
 ## Tue 1.12
 - **Section heads talk** (Raviv): TBD
 - **Mentoring & soldier development** (Karvitz): [lesson plan](https://drive.google.com/file/d/1sx8aQUSolV0eQQaqPm19PecyLwEmoyrX/view). Plenary opening, then 4 stations: measurable goals, letting soldiers fail, feedback, stretching a strong soldier.
-- **Red lines** (Raviv): TBD. Group A's folder: [red lines](https://drive.google.com/drive/folders/1aq0PvpKcKjrPHeSu_lCWbON_jIs7MOgj)
+- **Red lines** (Raviv): [session plan](https://docs.google.com/document/d/1lVoONocJ-8RkR0J3RqVh6NDPl0TBrEa0p6KXBvT-md0/edit). Group A's folder: [red lines](https://drive.google.com/drive/folders/1aq0PvpKcKjrPHeSu_lCWbON_jIs7MOgj)
 - **Postmortem lecture** (Noam Lichtblau): TBD
 - **Team-building evening**: TBD
 
@@ -30,7 +30,7 @@ Missing links are marked `TBD`. Please send them.
 - **Working with 80 – outside** (Avishai Kitron): TBD
 - **AI workshop** (Tomi): TBD
 - **Commanding in the daily flood**: [commander's sheet](https://drive.google.com/file/d/1siawrmOOcv7hKkGwz6jOY6he_TJny1yP/view) · [slides](https://drive.google.com/file/d/16wNYwgiDJA8FL7J7nDDgYg_PZK-fE7yw/view). Both are group A's (Shir). For group B: TBD, the session is on Wed 2.12.
-- **Working with 80 – inside** (Adiel Cohen): TBD
+- **Working with 80 – inside** (Adiel Cohen): TBD – Miki has the deck from a chat; it still needs to go into Drive
 - **Working with 80 – processing**: TBD
 
 ## Thu 3.12
