@@ -10,7 +10,7 @@ Source: the group B daily forms ("קורס רש"צים 2026 - קבוצת רבי�
 2. **Role concept – Miki** – 5.5 / 5.5 (n=10)
 3. **Role concept – Raviv** – 5.4 / 5.6 (n=10)
 4. **The "I" (Goni)** – 4.8 / 4.7 (n=10)
-5. **Opening talk** – 4.38 / 4.12 (n=8; 3 weren't there)
+5. **Opening talk** – 4.38 / 4.12 (n=8; 3 weren't there). One respondent scored it 2/2 but wrote only about the AWS talk (see below). Without them it's 4.71 / 4.43, still last.
 
 **Day-level:** comfort sharing 5.82, clarity of the link to course goals 5.91.
 
@@ -28,7 +28,8 @@ Source: the group B daily forms ("קורס רש"צים 2026 - קבוצת רבי�
 
 ### What to improve
 
-- **The opening talk was unclear about AWS.** Most of what trainees got from it was the schedule. One person didn't see what AWS's work had to do with the course. ❓ Did people mix up the opening talk with the AWS talk in the form? Next time, give each its own form item.
+- **Opening talk:** what trainees mostly got from it was the schedule.
+- **The AWS talk had no item in the form.** One respondent put their AWS comment ("nice to get to know the place, but unclear what AWS's work has to do with our course") and a 2/2 score under the opening talk. Next time, give every slot its own form item, including host-site talks.
 - **Send logistics before day 1.** Give the schedule and admin at the team-building day, so people arrive prepared.
 - **The "I" needs more time and more focus:**
   - Bring your old command concept (from officers' course) in advance, or print it, and spend real time rewriting it.

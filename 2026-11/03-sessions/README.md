@@ -29,7 +29,7 @@ Missing links are marked `TBD`. Please send them.
 ## Wed 2.12
 - **Working with 80 – outside** (Avishai Kitron): TBD
 - **AI workshop** (Tomi): TBD
-- **Commanding in the daily flood**: [commander's sheet](https://drive.google.com/file/d/1siawrmOOcv7hKkGwz6jOY6he_TJny1yP/view) · [slides](https://drive.google.com/file/d/16wNYwgiDJA8FL7J7nDDgYg_PZK-fE7yw/view). Both are group A's (Shir). ❓ Did group B use them?
+- **Commanding in the daily flood**: [commander's sheet](https://drive.google.com/file/d/1siawrmOOcv7hKkGwz6jOY6he_TJny1yP/view) · [slides](https://drive.google.com/file/d/16wNYwgiDJA8FL7J7nDDgYg_PZK-fE7yw/view). Both are group A's (Shir). For group B: TBD, the session is on Wed 2.12.
 - **Working with 80 – inside** (Adiel Cohen): TBD
 - **Working with 80 – processing**: TBD
 
