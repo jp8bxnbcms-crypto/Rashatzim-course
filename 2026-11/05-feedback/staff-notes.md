@@ -1,6 +1,6 @@
 # Staff notes – group B
 
-These are the course commanders' own observations. Each one is a judgment call by the staff, so it's recorded as a staff note, separate from trainee feedback, and isn't held to the "2+ respondents" rule. Where trainee feedback points the same way, the note says so.
+These are the course commanders' own observations. So far they come from Miki only; the other commanders may add their own sections. Each one is a judgment call by the staff, so it's recorded as a staff note, separate from trainee feedback, and isn't held to the "2+ respondents" rule. Where trainee feedback points the same way, the note says so.
 
 ## Day 1 – Sun 29.11 (Miki)
 
@@ -27,4 +27,4 @@ These are the course commanders' own observations. Each one is a judgment call b
 - **Nice, but a bit high-level.**
 - **For next time:** collect questions from trainees beforehand.
 - **Context:** this may be because the brigade is still being set up and the branch head is responsible for it.
-- **Open:** not clear it's worth bringing him to every cohort.
+- **Verdict (Miki):** relevant and needed, but not very substantive. Its value is in getting a feel for the spirit and direction, not in practical content. Keep it if possible, with questions collected in advance.
