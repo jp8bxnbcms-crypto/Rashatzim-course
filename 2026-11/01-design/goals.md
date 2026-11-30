@@ -76,9 +76,9 @@ Sub-goals:
 
 The top-level goal statement was **not** touched. The work was on the **sub-goals**, the categories that content gets mapped to. Done mainly on 19.11 and 24.11 ([conversations](../04-process/conversations.md)).
 
-**The big debates:**
+**Key calls:**
 - **Is AI a goal or a means?** *Decided: a goal in its own right*, not just a tool serving the other goals. You can see it in the sheet (AI has its own category with three sessions), but the decision itself was never written down until now. The 24.11 review flagged the cost: AI held about 4h, more than the course's core (team management, about 1h45). The suggestion to merge the AI sessions to free time for team management wasn't taken.
-- **Does service orientation (שירותיות) get in?** *Outcome: in.* It's a category in the goals tab, holding Partnerships and the two "Working with 80" sessions. ❓ Why it was kept.
+- **Service orientation (שירותיות)** wasn't debated. Miki added it as a sub-goal because he thought it was important, and because it's a different thing from **"expanding responsibility" (אחריות מרחיבה)**, which was the original candidate. It holds Partnerships and the two "Working with 80" sessions.
 
 **Restructuring of the categories:**
 - **"Content that existed but won't be included"** was added, so dropped items stay visible instead of disappearing.

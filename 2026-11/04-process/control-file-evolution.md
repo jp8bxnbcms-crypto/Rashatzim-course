@@ -25,16 +25,17 @@ The course calendar was built alongside the file: daily recurring blocks for gat
 - **פערים (gaps)** – added for open questions, unclear owners and pending decisions (for example: red lines had no owner; Zisko vs Avishai).
 - **Green text in the schedule = locked externally.**
 
-## 29.11 – consolidation
+## 29.11 – consolidation (from the 29.11 calendar conversation)
 
-- **פערים** was cleaned up: closed items deleted, and red lines assigned per group.
-- **פערים merged into מנהלות.** Each gap was reworded as a task under a "פערים" category, and the gaps tab was deleted.
-- **מנהלות merged into משימות תכנים, which was renamed משימות.** One tab now holds:
-  - content tasks per session, at the top
-  - "משימות נוספות" (prep / logistics / gaps), with owner, deadline and done
-  - "דילמות להכרעה", the open decisions, with owner, deadline and outcome
-- **Schedule ↔ calendar sync:** everything green in the sheet was turned into a calendar invite. Colours: shared = Sage, frame = Peacock, group A = Banana, group B = Lavender. Single-group events got the "קב׳ א׳ |" or "קב׳ ב׳ |" prefix.
-- **"Coordinate" statuses** in משימות were updated from the green slots.
+1. **פערים cleaned up.** Closed items were deleted, and red lines was assigned per group: B = Raviv, A = to be decided.
+2. **פערים merged into מנהלות.** Each gap was reworded as a task under a "פערים" category, and the gaps tab was deleted. Miki then renamed מנהלות to **משימות**.
+3. **Duplicates removed.** The tasks tab (ex-מנהלות, about 58 rows) and משימות תכנים overlapped. Rows for coordinating speakers and building content were already covered by משימות תכנים's "coordinate" and "prepare" columns, so they were deleted. Any detail that existed only in the admin row was moved first, such as owner (Goni) or notes ("4 slots of 30 min", "a game with AI, not just a bar"). The rule Miki set: content tasks live only in the content-task table.
+4. **The two tabs were unified into one tab, משימות**, in three sections:
+   - **content tasks** – kept in the משימות תכנים format: per session per group, four statuses
+   - **משימות נוספות** – prep, logistics and gaps, with owner, deadline and done
+   - **דילמות להכרעה** – the open decisions, with owner, deadline and outcome
+5. **Schedule ↔ calendar sync.** Everything green in the sheet became a calendar invite. Colours: shared = Sage, frame = Peacock, group A = Banana, group B = Lavender. Single-group events got the "קב׳ א׳ |" or "קב׳ ב׳ |" prefix. The task "move the schedule into the calendar" was then deleted, since it was done.
+6. **"Coordinate" statuses** in משימות were updated from the green slots.
 
 ## Current tabs (30.11)
 
@@ -52,4 +53,4 @@ The course calendar was built alongside the file: daily recurring blocks for gat
 - **Keep one tasks tab.** Separate gaps and admin tabs went stale and were merged within a week.
 - **Decide "locked = green + calendar invite" on day one.**
 
-> ❓ Miki, check this against what you remember. In particular: did משימות start as "משימות תכנים" and then absorb מנהלות, or the other way around?
+Source: the planning conversations, especially 24.11 "Draft schedule" and 29.11 "Course calendar". The Drive version history only exposes the latest revision to a non-owner.

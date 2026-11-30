@@ -23,6 +23,6 @@ Links: [control file](https://docs.google.com/spreadsheets/d/1ryOqrpzQEM0Bdj-rpX
 
 ## Open items
 
-- **Open ❓:** why service orientation was kept ([goals](01-design/goals.md#how-the-goals-were-shaped)); whether the control-file evolution is accurate ([control-file-evolution](04-process/control-file-evolution.md)).
+- **Open ❓:** none as of 30.11.
 - **Links to session material:** see the `TBD` entries in [03-sessions](03-sessions/README.md).
 - **Daily feedback exports** for group B.
