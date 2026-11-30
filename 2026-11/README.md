@@ -23,6 +23,6 @@ Links: [control file](https://docs.google.com/spreadsheets/d/1ryOqrpzQEM0Bdj-rpX
 
 ## Open items
 
-- **❓ markers in [slot-decisions](02-schedule/slot-decisions.md):** reasons that were never written down.
+- **❓ markers:** all resolved as of 30.11.
 - **Links to session material:** see the `TBD` entries in [03-sessions](03-sessions/README.md).
 - **Daily feedback exports** for group B.

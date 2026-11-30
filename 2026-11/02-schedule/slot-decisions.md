@@ -7,32 +7,32 @@ This is the core record of how the schedule was built. It goes day by day throug
 **How reasons are tagged:**
 - **stated** – someone said the reason at the time.
 - **constraint** – the move was forced by a rule or a locked slot. The rules are listed below.
-- **not recorded** – the change happened, but no reason was written down. These are marked **❓** and need filling in.
+- **not recorded** – the change happened, but no reason was written down. Marked **❓**. As of 30.11 none are open; mark new ones with ❓ as they come up.
 
 ## Rules that drove most moves
 
 1. **Two hours max.** No more than 2 hours of content in a row without a 15-minute break. This forced breaks in, and pushed sessions out, more often than anything else.
 2. **Locked slots.** A slot confirmed with an external speaker was locked: green text in the sheet, plus an invite in the calendar. Everything else moved around the locked slots.
 3. **Daily frame.** Day opening (15 min), lunch (60 min, sometimes 45), day summary (30 min). The target end time drifted: 17:00, then 17:30, then 18:00. In the final grid, days end between 16:30 and 18:45.
-4. **Shared vs split.** Content is split by group by default. Shared slots are for external lectures in the plenary.
+4. **Shared vs split.** Workshops run per group whenever possible (The "I", Tomi, Ezran, mentoring, command corners). Talks run in the plenary. Station formats (section heads) count as split even when both groups are in the room.
 5. **The groups mirror each other.** When one group has a workshop that only fits a small room (Tomi's AI workshop), the other group runs a different split session at the same time. The next day they swap.
 
 ---
 
 ## Sun 29.11
 
-- **09:00 Talk with AWS** `[shared, 30 min]`. Added on 29.11. Everything below it was pushed down 30 minutes. ❓ What was the talk, and why was it at the start of the course?
+- **09:00 Talk with AWS** `[shared, 30 min]`. Added on 29.11. Everything below it was pushed down 30 minutes. *Stated:* a briefing from the host site's staff. It's a fixed slot set by whichever venue hosts the course, so every cohort will have one. Plan for it from the start.
 - **09:30 Opening talk** `[B]`. Was 09:15–10:15 and got shorter after the AWS talk was added. Separate per group from the start. *Stated:* each group is fully independent ("we didn't want to hurt the course's quality").
-- **10:30 The "I" (Goni)** `[B]`. Originally planned shared (10:30–12:30). Now it runs at different times per group: B in the morning, A at 15:15. On 24.11 Miki asked to put Karvitz's role concept in group A's morning slot instead. ❓ Why stagger it? Was it so Goni could run it twice in a small room?
-- **13:30 Role concept – Raviv, 16:30 Role concept – Miki** `[B]`. One "course commanders' role concept" slot was split into four, one per commander, with each group hearing its own two. ❓ Reason not recorded.
+- **10:30 The "I" (Goni)** `[B]`. Originally planned shared (10:30–12:30). Now it runs at different times per group: B in the morning, A at 15:15. On 24.11 Miki asked to put Karvitz's role concept in group A's morning slot instead. *Stated:* Goni runs it for both groups, and it's a workshop. The general rule was to run as many workshops as possible separately per group.
+- **13:30 Role concept – Raviv, 16:30 Role concept – Miki** `[B]`. One "course commanders' role concept" slot was split into four, one per commander, with each group hearing its own two. *Stated:* the role concept is really each commander's command concept, so each one presents their own. That's how it's meant to be.
 - **14:30–16:15 360 questionnaire** `[B]`. First 45 min titled "with section heads (רמ"דים)". Extended to an hour, then split into a 15-min intro and an hour of processing with the commander, plus a 30-min buffer. The "with section heads" part was dropped once the section heads' talk moved to another day (Claude flagged the mismatch on 24.11).
-- **Removed:** "Preparing for the mock debrief" at 17:00 was deleted from the sheet and the calendar on 29.11. ❓ Why?
+- **Removed:** "Preparing for the mock debrief" at 17:00 was deleted from the sheet and the calendar on 29.11. *Stated:* the debriefing/learning time was cut, and the postmortem processing slot on Tuesday was added in its place.
 
 ## Mon 30.11
 
 - **09:00 Center genealogy (Shuki)** `[shared, 45 min]`. Added as new content on 24.11; it hadn't been in the first content pool. First at Mon 14:00, later locked 09:15–10:15. On 29.11 it was cut to 45 min and moved to 09:00 to make room for the branch head's talk. *Constraint.*
 - **10:00 Branch head talk (Karvitz with Noy)** `[shared]`. Sat on Thu 09:15 almost all along, and in the calendar it had wrongly landed on Wed at lunch. Moved to Monday on 29.11. *Stated:* time constraints.
-- **11:15 Time-management workshop (Ezran)** `[B only]`. Added late (28–29.11), and the title was fixed to "סדנת ניהול זמן". Shortened to fit the branch head's talk. Group A's grid is deliberately empty at this time ("leave group A completely free"). In the previous cohort Ezran ran "Start with why". *Stated:* it's a workshop, so it needs one group at a time. Miki and Raviv wanted it for B, and Ezran didn't have time to run it twice. ❓ What did group A do in that slot?
+- **11:15 Time-management workshop (Ezran)** `[B only]`. Added late (28–29.11), and the title was fixed to "סדנת ניהול זמן". Shortened to fit the branch head's talk. Group A's grid is deliberately empty at this time ("leave group A completely free"). In the previous cohort Ezran ran "Start with why". *Stated:* it's a workshop, so it needs one group at a time. Miki and Raviv wanted it for B, and Ezran didn't have time to run it twice. Group A does Commanding in the daily flood in that slot. *(The grid still shows it empty.)*
 - **13:30 Chief officer (מפמ"ר) talk (Shir)** `[shared, 90 min]`. Was 1h, later "maybe another half hour of מפמ"ר" was added, and it ended up 90 min. It began on Mon 09:15 and in the calendar collided with lunch (deleted on 29.11). Locked externally.
 - **15:30 Taking part in / leading change (Koren)** `[shared, locked]`. Moved the most of any slot:
   1. Tue 15:15
@@ -53,10 +53,10 @@ This is the core record of how the schedule was built. It goes day by day throug
 ## Tue 1.12
 
 - **09:15 Alignment before the AI days** `[shared, 15 min]`. Added on 29.11.
-- **09:30 Section heads talk (Raviv)** `[shared, locked]`. Moved Wed 15:15 → Thu (suggested to shorten Wednesday) → back → Tue 09:30. On 24.11 Miki classified it as split per group, but it ended up shared. Raviv had to confirm all 8 section heads were available. ❓ Why shared in the end?
+- **09:30 Section heads talk (Raviv)** `[parallel stations, locked]`. Moved Wed 15:15 → Thu (suggested to shorten Wednesday) → back → Tue 09:30. On 24.11 Miki classified it as split per group, but it ended up shared. Raviv had to confirm all 8 section heads were available. *Stated:* it isn't really shared. It runs as many small stations at the same time, with trainees from both groups rotating through them. In practice it's split, just in parallel.
 - **11:15–14:15 Mentoring (Karvitz), parts 1+2** `[B]`. Started at Mon 11:00–13:00 for everyone. When Tomi's workshop was split across Tue (A) and Wed (B), mentoring became the parallel track: B gets it on Tuesday while A is with Tomi, and A gets it on Wednesday. It's four 30-min stations, as Karvitz designed. Side effect: on each of those days Karvitz is away from his own group.
 - **14:15 Red lines** `[B]`. Moved Wed → split day. In group A it had no owner for a long time.
-- **15:00–15:45 gap** `[B]`. Group A has AI practice 2 here. Commanding in the daily flood sat in this slot for B and moved to Wednesday. ❓ Was the gap filled on the day?
+- **15:00–15:45 gap** `[B]`. Group A has AI practice 2 here. Commanding in the daily flood sat in this slot for B and moved to Wednesday. *Stated:* it will be filled with a daily command corner.
 - **16:00 Postmortem lecture (Noam Lichtblau) + 17:00 processing** `[shared + split]`. Added on 29.11 as the replacement for Learning culture (Atia). A 45-min split processing slot was added after it, and that cost a break: group A sits from 14:15 to 18:15 without one. Adding it displaced Koren from Tuesday.
 - **Evening: team-building** `[shared, 18:00–22:00]`. Outside official hours. Each staff picks 2 trainees to lead it. *Stated:* "a game with AI, not just a bar".
 - **How AI changes my management (Itai Bar-Virin):**

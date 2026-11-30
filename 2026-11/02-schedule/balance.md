@@ -24,7 +24,7 @@ To change a classification, edit `KIND` in the script. The "longest run" column 
 - **Monday is the talk-heavy day:** 4h45 of talks, mostly locked external speakers (Shuki, branch head, chief officer, Koren). Only Ezran's workshop and WLB are interactive.
 - **Thursday is all interactive:** no talks at all, all reflection and closure.
 - **Talks that got processing right after:** 360 (with commander), postmortem (45 min split), Working with 80 (45 min split, one session for both talks).
-- **Talks with no processing:** Shuki, branch head, chief officer, Koren, section heads. ❓ Was that a choice or a lack of time?
+- **Talks with no processing:** Shuki, branch head, chief officer, Koren. The section heads talk is listed as a talk here, but it actually runs as small-group stations.
 - **Two-hour rule:**
   - **Wed:** 10:15–15:00 is Tomi's block. "Lunch + practice" is counted as content, so this is a judgment call.
   - **Tue:** postmortem, then processing, then day summary, with no break from 16:00.
