@@ -7,7 +7,7 @@ This is the core record of how the schedule was built. It goes day by day throug
 **How reasons are tagged:**
 - **stated** – someone said the reason at the time.
 - **constraint** – the move was forced by a rule or a locked slot. The rules are listed below.
-- **not recorded** – the change happened, but no reason was written down. Marked **❓**. As of 30.11 none are open; mark new ones with ❓ as they come up.
+- **not recorded** – the change happened, but no reason was written down. Marked **❓**. Two are open as of 2.12, both in "As run" below.
 
 ## Rules that drove most moves
 
@@ -89,6 +89,40 @@ This is the core record of how the schedule was built. It goes day by day throug
 - **Closing ceremony.** Still undecided whether it's Thursday or Sunday morning at the base with senior staff. It's not in the grid.
 
 ---
+
+## As run: days 2–4 (group B)
+
+These are the changes made during the course, compared with the 30.11 plan above. The sources are the course calendar (which Miki kept in line with what actually happened), the daily forms, Miki's notes and the [2.12 snapshot](snapshots/2026-12-02_grid.csv). The sheet itself wasn't updated for every change, so on Mon–Tue it doesn't match what ran.
+
+### Mon 30.11
+- **WLB corner (17:15) didn't run.** It moved to Tue 15:00. *Stated (Miki):* one talk too many came into Monday because of an outside speaker's schedule. ❓ Which talk – most likely the branch head talk, moved in on 29.11.
+- **No processing slot on Monday.** Monday's talks were processed on Tuesday instead. *Stated (Miki):* see [staff notes](../05-feedback/staff-notes.md#day-2--mon-3011-miki-after-the-trainee-feedback).
+- Everything else ran as planned.
+
+### Tue 1.12
+- **09:15 Day opening** for B (A had "Alignment before the AI days" at the same time).
+- **11:15 "Planning the flexible slot"** (15 min) was added. *Constraint:* the staff were rebuilding the day.
+- **Mentoring (Karvitz) was cut to one hour, 11:30–12:30.** It was planned as two parts (11:15–12:15 and 13:15–14:15). *Stated (Miki):* the content was prepared by group A without sync with B, so B ran a shorter version and improvised parts of it.
+- **13:30–14:45 "Flexible slot" = small-group processing of day 2.** *Stated (Miki):* to make up Monday's missing processing.
+- **15:00–15:45 command corner = WLB**, moved from Monday. Red lines, planned here, moved to Wednesday. *Constraint.*
+- Postmortem, its processing and the team-building evening ran as planned.
+
+### Wed 2.12
+- **09:05–09:40 Talk following a command incident**, added that morning. *Stated (Miki):* there was a command incident in which a soldier was killed, and the day changed around it.
+- **Avishai (Working with 80 – outside) was cancelled for B.** It was first moved from 09:15 to 14:45, then dropped. A had it at 09:15. *Constraint.*
+- **Tomi's workshop: 09:40–14:30**, starting about 35 minutes early, with lunch and practice in the middle.
+- **14:45–15:30 command corner = red lines.** Planned here was "Commanding in the daily flood". The corner came forward to close the gap left by Avishai.
+- **15:30–16:30 Adiel, then 16:30–17:15 processing.** Brought forward an hour to close the gap left by Avishai. Adiel could only do this by swapping groups, so B had him at 15:30 and A at 16:30 instead of the other way round. *Constraint.*
+- **Miki's hindsight:** Avishai in the morning, Adiel at midday, then a session that builds an output.
+
+### Thu 3.12 (plan as of 2.12 evening)
+- **09:00–09:10 Day opening, then 09:10–10:00 AWS Innovation** (new), **10:00–10:45 Managing under uncertainty**.
+- **11:00–12:00 "1:1 summary activity" replaces "The Clock".** It's a speed-dating format: 13 trainees, 15-min pairs ([Raviv's doc](https://docs.google.com/document/d/1q-xgT0WM6fzpHNL15eDEB17hlRtmIlBjGaD3O_l40Zc/edit) · [slides](https://docs.google.com/presentation/d/1xO_isymXbz9GOj-wtIdnsYXeHX2e6D4zqbK-lRxwsew/edit)). ❓ Reason for the swap.
+- **13:00–14:30 Bridge to reality, 14:30–15:15 Course summary, 15:15–15:45 Day summary.** The day ends at about 15:45, earlier than planned.
+
+### Patterns from days 2–4
+- **Late changes never named a trade-off.** The branch head talk came into Monday, and processing slipped a day. Red lines slid into Wednesday's corner.
+- **The flexible content absorbed every shock.** Corners, processing and mentoring changed every day. The locked external slots almost never did. That's where the lowest scores came from. See [retro-days-2-4](../04-process/retro-days-2-4.md).
 
 ## Dropped: planned and scheduled, then removed
 
