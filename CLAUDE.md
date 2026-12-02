@@ -22,7 +22,13 @@ Each course commander documents **their own group**:
 5. **Every move needs a reason.** In `slot-decisions.md`, tag each change *stated* (someone said why), *constraint* (forced by a rule or a locked slot), or ❓ (reason unknown; ask the commander and fill it in).
 6. **Schedule snapshots:** export 'לוז משוער' (values plus merges) to `02-schedule/snapshots/<date>_grid-raw.json`, run `tools/grid_to_group.py`, and commit each snapshot on its own.
 7. **English in the repo.** Keep Hebrew only for names, quotes, and sheet or tab titles.
-8. **One branch and PR per day or topic.** Use a merge commit (not squash), so the dated history stays.
+8. **One branch and PR per day or topic.** Use a merge commit (not squash), so the dated history stays. Several days can share one PR when they're written up together; then split the commits by topic (feedback, staff notes, schedule, process).
+9. **Label who said it.** In staff notes and retros, mark each point:
+   - **[Name]** – the commander said it.
+   - **[Inferred]** – Claude's reading of their words or of the records.
+   - **💡 [Claude]** – Claude's own suggestion, not yet discussed by the staff.
+
+   Never present a Claude suggestion as a staff decision.
 
 ## Daily routine during the course
 

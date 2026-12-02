@@ -10,5 +10,9 @@
 - **28.11** – Group B opening talk finalised. Lesson plans uploaded to Drive.
 - **29.11 (day 1)** – Many late changes: AWS talk, Ezran, the branch head talk moved to Monday, Koren moved to Monday, postmortem added, learning culture and partnerships dropped. Everything locked moved to the calendar. Daily survey built. Day 1 ran as in the grid, with no timing deviations (Miki). → [slot-decisions](../02-schedule/slot-decisions.md)
 - **End of day 1** – This repo created. It covers preparation and day 1, and includes a snapshot of the plan for days 2–5.
-- **30.11–3.12** – Added one day at a time, after each day's feedback.
+- **30.11 (day 2)** – One talk too many: the WLB corner didn't run, and no processing happened that day. Miki was away in the evening.
+- **1.12 (day 3)** – Day 2's processing was made up in a "flexible slot". Mentoring (content prepared by group A) was cut to an hour and partly improvised. WLB ran here. The postmortem was the top session of the week. Team-building evening.
+- **2.12 (day 4)** – A command incident in which a soldier was killed. Group B opened with a talk about it; Avishai's talk was cancelled for B. Tomi's AI workshop, red lines corner, Adiel. In the evening, Thursday was rearranged: AWS Innovation added, and a 1:1 speed-dating summary replaced "The Clock".
+- **2.12 evening** – Days 2–4 were added to this repo in one PR: feedback, staff notes, as-run changes, and a [retro](retro-days-2-4.md).
+- **3.12** – To be added after its feedback.
 - **After 3.12** – Feedback → [05-feedback](../05-feedback/)
