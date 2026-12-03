@@ -38,7 +38,8 @@ These are the course commanders' own observations. So far they come from Miki on
 
 ### Monday was overloaded, and the processing slipped to Tuesday
 - **[Miki]** One talk too many came into Monday because of an outside speaker's schedule. Trainees felt there was a lot going on, and Miki wasn't there in the evening.
-- **[Inferred]** The extra talk is most likely the branch head talk, which moved from Thursday to Monday on 29.11 for "time constraints" ([slot-decisions](../02-schedule/slot-decisions.md#mon-3011)). Nothing was taken out to make room for it. ❓ Miki to confirm.
+- **[Miki]** (3.12) The extra talk was the branch head talk, which moved from Thursday to Monday on 29.11 for \"time constraints\" ([slot-decisions](../02-schedule/slot-decisions.md#mon-3011)).
+- **[Inferred]** Nothing was taken out to make room for it.
 - **[Inferred]** The WLB corner planned for 17:15 didn't run on Monday (it isn't in the day 2 form). It ran on Tuesday at 15:00.
 - **Trainee feedback agrees:** "a heavy day full of lectures", and asks for more small-group processing (2). Comfort sharing was 5.33, the lowest of the week.
 

@@ -31,10 +31,6 @@ Links: [control file](https://docs.google.com/spreadsheets/d/1ryOqrpzQEM0Bdj-rpX
 
 ## Open items
 
-- **Open ❓** (2.12):
-  - Which talk overloaded Monday? (most likely the branch head talk)
-  - Why did "The Clock" become a 1:1 summary?
-  
-  Both are in [slot-decisions](02-schedule/slot-decisions.md#as-run-days-24-group-b).
+- **Open ❓:** none as of 3.12.
 - **Links to session material:** see the `TBD` entries in [03-sessions](03-sessions/README.md).
 - **Daily feedback exports** for group B: days 1–4 are in; day 5 is still to come.
