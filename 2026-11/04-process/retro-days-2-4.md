@@ -24,7 +24,7 @@ Sources: [slot-decisions](../02-schedule/slot-decisions.md), [balance](../02-sch
   - The processing moved to Tuesday, where it felt repetitive (4).
 - **Signal before the day:**
   - `balance.md` showed Monday as "the talk-heavy day: 4h45 of talks", and listed Shuki, the branch head, the chief officer and Koren under "talks with no processing".
-  - The branch head talk was added to Monday on 29.11, and nothing was removed to make room for it.
+  - The branch head talk was added to Monday on 29.11, and nothing was removed to make room for it. **[Miki]** (3.12) This was the talk that tipped Monday over.
 - **Detectable? Yes.** The warning was written down before day 2, but nothing was set up to act on it.
 
 ### 2. The mentoring content didn't fit group B

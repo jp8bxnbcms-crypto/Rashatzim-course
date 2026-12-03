@@ -7,7 +7,7 @@ This is the core record of how the schedule was built. It goes day by day throug
 **How reasons are tagged:**
 - **stated** – someone said the reason at the time.
 - **constraint** – the move was forced by a rule or a locked slot. The rules are listed below.
-- **not recorded** – the change happened, but no reason was written down. Marked **❓**. Two are open as of 2.12, both in "As run" below.
+- **not recorded** – the change happened, but no reason was written down. Marked **❓**. None open as of 3.12.
 
 ## Rules that drove most moves
 
@@ -95,7 +95,7 @@ This is the core record of how the schedule was built. It goes day by day throug
 These are the changes made during the course, compared with the 30.11 plan above. The sources are the course calendar (which Miki kept in line with what actually happened), the daily forms, Miki's notes and the [2.12 snapshot](snapshots/2026-12-02_grid.csv). The sheet itself wasn't updated for every change, so on Mon–Tue it doesn't match what ran.
 
 ### Mon 30.11
-- **WLB corner (17:15) didn't run.** It moved to Tue 15:00. *Stated (Miki):* one talk too many came into Monday because of an outside speaker's schedule. ❓ Which talk – most likely the branch head talk, moved in on 29.11.
+- **WLB corner (17:15) didn't run.** It moved to Tue 15:00. *Stated (Miki):* one talk too many came into Monday because of an outside speaker's schedule. That was the branch head talk, which moved in on 29.11 (confirmed by Miki, 3.12).
 - **No processing slot on Monday.** Monday's talks were processed on Tuesday instead. *Stated (Miki):* see [staff notes](../05-feedback/staff-notes.md#day-2--mon-3011-miki-after-the-trainee-feedback).
 - Everything else ran as planned.
 
@@ -117,7 +117,7 @@ These are the changes made during the course, compared with the 30.11 plan above
 
 ### Thu 3.12 (plan as of 2.12 evening)
 - **09:00–09:10 Day opening, then 09:10–10:00 AWS Innovation** (new), **10:00–10:45 Managing under uncertainty**.
-- **11:00–12:00 "1:1 summary activity" replaces "The Clock".** It's a speed-dating format: 13 trainees, 15-min pairs ([Raviv's doc](https://docs.google.com/document/d/1q-xgT0WM6fzpHNL15eDEB17hlRtmIlBjGaD3O_l40Zc/edit) · [slides](https://docs.google.com/presentation/d/1xO_isymXbz9GOj-wtIdnsYXeHX2e6D4zqbK-lRxwsew/edit)). ❓ Reason for the swap.
+- **11:00–12:00 "1:1 summary activity" replaces "The Clock".** It's a speed-dating format: 13 trainees, 15-min pairs ([Raviv's doc](https://docs.google.com/document/d/1q-xgT0WM6fzpHNL15eDEB17hlRtmIlBjGaD3O_l40Zc/edit) · [slides](https://docs.google.com/presentation/d/1xO_isymXbz9GOj-wtIdnsYXeHX2e6D4zqbK-lRxwsew/edit)). *Stated (Miki, 3.12):* \"The Clock\" was always a placeholder for a 1:1 summary activity; the staff chose a different method for it.
 - **13:00–14:30 Bridge to reality, 14:30–15:15 Course summary, 15:15–15:45 Day summary.** The day ends at about 15:45, earlier than planned.
 
 ### Patterns from days 2–4
