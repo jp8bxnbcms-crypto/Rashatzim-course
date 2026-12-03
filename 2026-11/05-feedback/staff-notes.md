@@ -95,3 +95,25 @@ These are the course commanders' own observations. So far they come from Miki on
   4. Each person ends with one sentence: what they'll do.
 
   For red lines specifically: separate *value → norm → red line* (only 2–3 behaviours with no discussion), and let each team lead draft their own 2–3 lines as the output.
+
+## Day 5 – Thu 3.12 (Miki, before the trainee feedback)
+
+### Bridge to reality: worked
+- **[Miki]** The bridge-to-reality sessions were done right, and were relatively good.
+
+### Closing ceremony: short and to the point
+- **[Miki]** The ceremony was short and to the point.
+- **[Inferred]** This settles the open question of Thursday vs Sunday at the base: it happened on Thursday.
+
+### Managing under uncertainty: unstructured again
+- **[Miki]** The staff again chose an unstructured method, and it didn't work. In hindsight it continued a series of wrong decisions that had become fixed: the same free-style choice as WLB (day 3) and red lines (day 4).
+
+### The lesson across the week
+- **[Miki]** He needs to give these sessions a structure. Talking and hoping it goes well doesn't always produce practical tools or good enough takeaways, and it turns into a living-room chat. He had worried about this going in.
+- **[Miki]** The staff should have spotted it earlier, from the day summaries.
+- **[Inferred]** The signal was in the forms in time:
+  - **Day 3:** WLB was called free style and unstructured (5).
+  - **Day 4:** red lines, the same complaint (7).
+
+  The uncertainty corner on day 5 was the third time.
+- 💡 **[Claude]** Make the format of each corner one of the items in the evening-before check, and change tomorrow's corner as soon as one day's form flags it. Here that would have meant the morning of day 4. See [retro, point 1](../04-process/retro-days-2-4.md#how-to-catch-these-earlier).

@@ -86,7 +86,7 @@ This is the core record of how the schedule was built. It goes day by day throug
 - **13:15 Bridge to reality** `[shared]`. The goals tab said "everyone", the content tab said "split". It ended up shared.
 - **14:30 Course summary** `[B]`. Originally two 75-min parts, now one 90-min slot.
 - **Ending.** Thursday was shortened on purpose, to end at 16:30 (Miki, 24.11).
-- **Closing ceremony.** Still undecided whether it's Thursday or Sunday morning at the base with senior staff. It's not in the grid.
+- **Closing ceremony.** It was undecided for a long time: Thursday, or Sunday morning at the base with senior staff. In the end it was held on Thursday, short and to the point (Miki, 3.12).
 
 ---
 

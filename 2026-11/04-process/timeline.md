@@ -14,5 +14,5 @@
 - **1.12 (day 3)** – Day 2's processing was made up in a "flexible slot". Mentoring (content prepared by group A) was cut to an hour and partly improvised. WLB ran here. The postmortem was the top session of the week. Team-building evening.
 - **2.12 (day 4)** – A command incident in which a soldier was killed. Group B opened with a talk about it; Avishai's talk was cancelled for B. Tomi's AI workshop, red lines corner, Adiel. In the evening, Thursday was rearranged: AWS Innovation added, and a 1:1 speed-dating summary replaced "The Clock".
 - **2.12 evening** – Days 2–4 were added to this repo in one PR: feedback, staff notes, as-run changes, and a [retro](retro-days-2-4.md).
-- **3.12** – Group A's day 1–4 scores added and compared with group B ([comparison](../05-feedback/comparison-a-vs-b.md)). Day 5 is to be added after its feedback.
+- **3.12** – Group A's day 1–4 scores added and compared with group B ([comparison](../05-feedback/comparison-a-vs-b.md)). Day 5: bridge to reality worked, the closing ceremony was short and to the point, and the uncertainty corner was unstructured again (staff notes). The trainee feedback is still to come.
 - **After 3.12** – Feedback → [05-feedback](../05-feedback/)
