@@ -56,6 +56,7 @@ These are the course commanders' own observations. So far they come from Miki on
 ### Mentoring content wasn't synced between the groups
 - **[Miki]** The mentoring content was prepared by group A's staff, without enough sync with group B. It didn't fit group B well enough, so the staff had to build parts of it on the spot, and some parts ran without structure.
 - **[Inferred]** On the calendar, group B's mentoring was cut from two one-hour parts to a single hour (11:30–12:30). Miki was also looking up mentoring frameworks at 08:10 that morning ([conversation](https://claude.ai/chat/f8ed386a-f009-4e69-8140-aadb0ec9635f)).
+- **[Miki]** (3.12) What saved it: group B brought in additional section heads and let them run sessions. They were talented people, and that's what lifted the score.
 - **Trainee feedback partly agrees:** mentoring still scored high (6.15 / 5.85, 2nd of the day), but 3 respondents asked for prepared topics and formats instead of free style.
 
 ### Processing of day 2 on day 3: repetitive, and pointless for some

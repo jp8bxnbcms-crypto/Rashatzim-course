@@ -9,6 +9,7 @@ Links: [control file](https://docs.google.com/spreadsheets/d/1ryOqrpzQEM0Bdj-rpX
 ## What the next course team should take from this
 
 1. **What worked best and what worked least.** After day 4, the top sessions are 360, the postmortem lecture, the mentoring stations and AI part 2. All four came with a method or tool. At the bottom are the opening talk, center genealogy, the red-lines corner and day 3's processing. → [ranking](05-feedback/analysis.md#across-days-14)
+   - **Compared with group A** ([comparison](05-feedback/comparison-a-vs-b.md)): group A scores about 0.9 higher on everything, including shared talks. Beyond that, the biggest gaps are the command corners, where group A used a structured, practical format and B used free style. B's improvised mentoring held level, thanks to the section heads it brought in.
 2. **What was missing most.** Topics trainees asked for, plus gaps the staff found during planning:
    - **Getting partners on board, and project management.** Requested on every day, and never scheduled.
    - **Team management** was underweighted.
