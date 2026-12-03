@@ -93,6 +93,7 @@ Sources: [slot-decisions](../02-schedule/slot-decisions.md), [balance](../02-sch
 
 - **The warnings were in the repo, but nothing triggered acting on them.** `balance.md` flagged Monday and Wednesday before day 2. The 30.11 plan showed Adiel's late slot. `prep-tasks.md` showed mentoring and the corners unprepared. All of it was correct and visible, and none of it fed into a decision.
 - **The staff's own content got the least preparation.** The external speakers who were locked in got coordination and QA. The internal "flex" content (corners, processing, mentoring built by the other group) got nothing like that, and it scored lowest.
+- **The same choice repeated after the feedback had already flagged it.** Group B chose a free-style format for three corners in a row: WLB on day 3, red lines on day 4, and managing under uncertainty on day 5. The day 3 form already called it unstructured. **[Miki]** (3.12) It was a series of wrong decisions that had become fixed. It should have been caught from the day summaries; without structure the sessions turn into a living-room chat.
 - **Late additions never named a trade-off.** The branch head talk was added to Monday, red lines moved to Wednesday, and processing was pushed to Tuesday. Each time, nothing was explicitly taken out.
 
 ## How to catch these earlier
