@@ -102,7 +102,7 @@ These are the changes made during the course, compared with the 30.11 plan above
 ### Tue 1.12
 - **09:15 Day opening** for B (A had "Alignment before the AI days" at the same time).
 - **11:15 "Planning the flexible slot"** (15 min) was added. *Constraint:* the staff were rebuilding the day.
-- **Mentoring (Karvitz) was cut to one hour, 11:30–12:30.** It was planned as two parts (11:15–12:15 and 13:15–14:15). *Stated (Miki):* the content was prepared by group A without sync with B, so B ran a shorter version and improvised parts of it.
+- **Mentoring (Karvitz) was cut to one hour, 11:30–12:30.** It was planned as two parts (11:15–12:15 and 13:15–14:15). *Stated (Miki):* the content was prepared by group A without sync with B, so B ran a shorter version and improvised parts of it, bringing in additional section heads to run sessions.
 - **13:30–14:45 "Flexible slot" = small-group processing of day 2.** *Stated (Miki):* to make up Monday's missing processing.
 - **15:00–15:45 command corner = WLB**, moved from Monday. Red lines, planned here, moved to Wednesday. *Constraint.*
 - Postmortem, its processing and the team-building evening ran as planned.
