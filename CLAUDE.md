@@ -16,7 +16,7 @@ Each course commander documents **their own group**:
 ## Rules
 
 1. **Links, not files.** Decks and lesson plans stay in Drive; the repo links to them from `03-sessions/README.md`.
-2. **No personal data.** No trainee names, absences, personal numbers, or 360 answers. Feedback goes in as numeric scores (no timestamps) plus analysis; free text stays in the source form sheet, which the analysis links to.
+2. **No personal data.** No trainee names, absences, personal numbers, or 360 answers. Feedback goes in as numeric scores (no timestamps) plus analysis: keep/improve themes with counts. Free text stays in the source form sheets; every sheet is listed in the cohort's `05-feedback/sources.md`. With Drive access, open the sheets for the original wording.
 3. **A lesson must recur.** Only themes raised by 2+ respondents, or a trend across days, count as lessons; write the count next to each one. A single comment goes under "Single mentions (not lessons)".
 4. **Staff notes are separate from trainee feedback.** They're the commander's judgment and aren't held to rule 3. Say so when trainee feedback points the same way.
 5. **Every move needs a reason.** In `slot-decisions.md`, tag each change *stated* (someone said why), *constraint* (forced by a rule or a locked slot), or ❓ (reason unknown; ask the commander and fill it in).
