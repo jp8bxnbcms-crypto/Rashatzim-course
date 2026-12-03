@@ -1,6 +1,6 @@
 # Group A vs group B: same content, different scores (days 1–4)
 
-Written on 3.12. It compares the two groups' daily forms on the sessions both groups had: the shared plenary talks, and the content each group ran separately.
+Written on 3.12. It covers the sessions both groups had. Shared plenary talks get one combined score from both groups. Content that each group ran separately is compared group against group.
 
 **Sources:**
 - Group B: [raw/](raw/) `*_group-b_scores.csv` and [analysis.md](analysis.md).
@@ -17,13 +17,51 @@ Scores are *meaningful / contributed*, group B first, then group A.
 
 ## Read this first: group A scores higher across the board
 
-- **Same talk, same room, same time.** On the six shared sessions (Shuki, branch head, chief officer, Koren, section heads, postmortem), group A scored about **0.9 higher** on average.
+- **Same talk, same room, same time.** On the six shared talks (Shuki, branch head, chief officer, Koren, section heads, postmortem), group A scored about **0.9 higher** on average.
 - **Clarity of the link to course goals.** Group A is higher on every day: 6.5–6.75, against 5.8–6.5 for group B.
 - **Comfort sharing.** Group B was higher on day 1 (5.82 vs 5.50). From day 2 on, group A rose every day (6.07, 6.25, 6.42), while group B went up and down (5.33, 6.23, 5.77).
-- **So a gap of about 0.9 is just the difference between the groups**, not a sign that a session worked worse for B. Only gaps clearly above that baseline, or clearly below it, say something about a session.
-- **[Miki]** On the shared talks, it's probably just the people in the groups. Nothing in how those talks ran differed between the groups.
+- **So a gap of about 0.9 is just the difference between the groups**, not a sign that a session worked worse for one of them. Only gaps clearly above that baseline, or clearly below it, say something about a session.
+
+## Shared talks: one combined score, not compared
+
+**[Miki]** A talk that both groups heard together, in one room, should get one score from everyone together, with all the comments pooled. Splitting it by group doesn't make sense, because the content was delivered once. Content that was the same but ran separately in each group (The "I", 360, AI, mentoring, the corners) is still compared below.
+
+Scores are *meaningful / contributed*, both groups together. Counts in brackets are respondents from both groups.
+
+### Postmortem lecture (Noam Lichtblau) – 6.40 / 6.48 (n=25)
+- Top shared talk; nobody scored it 3 or below.
+- **Keep:** an outside company's debrief method, with practical tools. "Bring it again" (15+).
+- **Improve:** add practice, a case study or more time for questions (4).
+- **[Inferred]** The one place where the split says something: group B's score was only 0.4 below group A's, smaller than the 0.9 baseline. Group B processed the talk straight after it. In group A, 10 of 12 respondents said their processing slot didn't happen.
+
+### Leading change (Koren) – 6.00 / 5.92 (n=26)
+- **Keep:** practical and interactive, with a model that fits everyone (10+). Working on trainees' own real problems (3).
+- **Improve:** more individual practice on your own change, beyond the shared examples (3). Too late in the day (2).
+
+### Chief officer talk – 5.96 / 5.73 (n=26)
+- **Keep:** a senior officer coming in person and setting clear expectations (8+). Questions collected in advance worked (2).
+- **Improve:** some of it had been heard before, in קמנים or elsewhere (3).
+
+### Branch head talk – 5.92 / 5.36 (n=25)
+- **Keep:** important to meet him (10+). He explained the rationale for the brigade (6).
+- **Improve:** high-level, little to take away (4). Collect questions in advance, and leave more time for them (4). A short deck on the brigade (2).
+
+### Section heads stations – 5.80 / 5.48 (n=25)
+- **Keep:** small, intimate groups rotating between section heads (11).
+- **Improve:**
+  - more time (8)
+  - more structure: questions prepared in advance, or each section head bringing a topic (7). **[Miki]** Preparing questions is probably a lesson for both groups.
+  - let trainees choose which section heads they meet (2)
+
+### Center genealogy (Shuki) – 5.00 / 4.79 (n=24)
+- Lowest shared talk; 7 scored "contributed" 3 or below.
+- **Improve:** the purpose and the link to the course weren't clear (7). Cut the "history lesson" and focus on command stories and messages; hard to follow without background on the units and people (5).
+- **Keep:** the personal, subjective way he told it (5).
+- **[Miki]** Not worth exploring further.
 
 ## Real gaps: group B clearly lower than the baseline explains
+
+These are sessions each group ran separately, with its own facilitator or format.
 
 ### Red lines command corner – 4.69 / 4.23 vs 6.18 / 5.82
 - **Gap:** 1.5 / 1.6. Different facilitators, same topic.
@@ -40,38 +78,6 @@ Scores are *meaningful / contributed*, group B first, then group A.
 - **Group B wrote:** more practice, less "why"; scattered, free style, no methods (5).
 - **Group A had:** an activity where each person talks about themselves outside the army. One respondent there also missed practical tools.
 - **[Miki]** Same story as red lines. Group A gave practical tools and structure; group B chose an unstructured format on purpose.
-
-### Leading change (Koren, shared) – 5.17 / 5.00 vs 6.71 / 6.71
-- **Gap:** 1.5 / 1.7, the biggest of the week for a session that was identical in both groups.
-- **Group B wrote:**
-  - show how a change process looks in practice (2)
-  - give each person time to break down their own change (1)
-  - too late in the day to concentrate (1)
-- **Group A wrote:** interactive, a model that fits everyone.
-- **[Miki]** He doesn't know what made the difference.
-- **[Inferred]** Group B sat through Ezran's 90-minute workshop the same morning, and group A didn't.
-
-### Center genealogy (Shuki, shared) – 4.50 / 4.08 vs 5.50 / 5.50
-- **Gap:** 1.0 / 1.4.
-- **Group B wrote:** purpose and link to the course unclear (4); hard to follow without background on the units and people (3).
-- **Group A:** two respondents said the same thing ("cut the history lesson, focus on command stories").
-- **[Miki]** Not interesting to explore further.
-
-### Branch head talk (shared) – 5.75 / 4.75 vs 6.08 / 5.92
-- **Gap:** 0.3 / 1.2. The gap is on "contributed".
-- **Group B wrote:** high-level, little to take away (3); collect questions in advance (2).
-- **[Miki]** Most likely the character of the people in each group.
-
-### Chief officer talk (shared) – 5.75 / 5.17 vs 6.14 / 6.21
-- **Gap:** 0.4 / 1.0. Group B wrote almost no criticism.
-- **[Inferred]** Two group A respondents said they had heard the same talk before in קמנים, and they still scored it higher.
-- **[Miki]** No logical reason he can see.
-
-### Section heads stations (shared) – 5.31 / 5.08 vs 6.33 / 5.92
-- **Gap:** 1.0 / 0.8.
-- **Group B wrote:** more time (5); more direction from the section heads themselves (4).
-- **Group A wrote:** after two rounds there were no questions left; come prepared with questions (2).
-- **[Miki]** Maybe a shared lesson for both groups: prepare questions in advance.
 
 ## No real gap: within the baseline
 
@@ -97,9 +103,8 @@ These look lower for B in absolute terms, but the gap is about the size of the d
 - **[Miki]** Mainly the hour. That fits group B's "too late" comments (2), but group A had Adiel an hour later still.
 
 ### The "I" (Goni) – 4.8 / 4.7 vs 5.36 / 5.45
-- **Gap:** 0.6 / 0.75.
-- **Group B wrote:** more time to rewrite your own concept (5).
-- **Group A wrote:** "we've done most of these exercises before", and "what's the practical part?"
+- **Gap:** 0.6 / 0.75. Most of it comes from one outlier respondent in group B, who scored the whole of day 1 at 2–4. Without them, B is 5.0 / 4.9.
+- **[Miki]** No conclusion to draw from it.
 
 ## Where group B did better than the baseline predicts
 
@@ -109,13 +114,6 @@ These look lower for B in absolute terms, but the gap is about the size of the d
 - **Group A's version:** ran in full, with a paper-airplanes activity. Two group A respondents said the activity took too much of the time; one couldn't see how parts of it linked to mentoring.
 - **[Miki]** The improvisation is what lifted it. Group B brought in additional section heads and let them run sessions, and they were talented people.
 - **Group B's comments agree:** they praised the small groups and the 1:1 conversations with a section head (several).
-
-### Postmortem (shared) – 6.15 / 6.31 vs 6.67 / 6.67
-- **Gap:** 0.4.
-- **[Inferred]** The likely difference is processing:
-  - Group B processed it straight after the lecture.
-  - In group A, 10 of 12 respondents said the processing slot didn't happen, and one said there was no processing time.
-  - Group A also asked for more practice time (2).
 
 ### 360 – 6.27 / 6.18 vs 6.45 / 6.36, and AI part 2 – 6.00 / 6.00 vs 6.33 / 6.08
 - **Gap:** about 0.2 each.
@@ -130,7 +128,8 @@ These look lower for B in absolute terms, but the gap is about the size of the d
 ## What the comparison adds
 
 - **Structured, practical formats beat free style, and the corners show it most clearly.** The same topic, with a game or a fixed structure, scored about 1.5 higher. This confirms the corner format suggested in [retro-days-2-4](../04-process/retro-days-2-4.md#how-to-catch-these-earlier) (point 4).
-- **Processing right after a talk pays off.** The postmortem gap is small because group B processed it straight away. The day 3 processing that came a day late scored low ([analysis](analysis.md#day-3--tue-112-responses-n13)). It's the timing that matters, not having processing as such.
+- **Processing right after a talk pays off.** On the postmortem, group B was closer to group A than the baseline predicts, and B was the group that processed it straight away. The day 3 processing that came a day late scored low ([analysis](analysis.md#day-3--tue-112-responses-n13)). It's the timing that matters, not having processing as such.
+- **Shared talks are scored together.** Each one gets one combined score, from both groups. The 0.9 gap between the groups on these talks is about the groups, not the talks.
 - **Shared lesson for both groups:** for section heads and senior talks, collect questions in advance.
 - **Who runs the session can matter more than the plan.** Group B's mentoring was improvised but run by strong section heads, and it held level with group A's full lesson plan.
 - 💡 **[Claude]** Next cohort: decide each command corner's format jointly across the groups before the course. Each group can still choose its own content and facilitator.

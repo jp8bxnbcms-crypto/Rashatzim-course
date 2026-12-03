@@ -207,6 +207,8 @@ The day opened with a talk after a command incident (see [staff notes](staff-not
 
 The table is here because it's the comparison across sessions; the per-day sections above use lists.
 
+This table is group B only. For the shared talks (Shuki, branch head, chief officer, Koren, section heads, postmortem), the combined score from both groups is the one to use: see [comparison › shared talks](comparison-a-vs-b.md#shared-talks-one-combined-score-not-compared).
+
 | Day | Comfort sharing | Clarity of link to goals |
 |---|---|---|
 | 1 | 5.82 | 5.91 |
