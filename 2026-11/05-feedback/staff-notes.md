@@ -51,6 +51,11 @@ These are the course commanders' own observations. So far they come from Miki on
 ### Branch head talk
 - **Trainee feedback agrees with the staff note:** high-level, little to take away (3); collect questions in advance, as was done for the chief officer (2, including one trainee asking for exactly that).
 
+### Time-management workshop (Ezran): the speaker's response
+- **[Ezran]** (6.12, reply to the feedback) "Mainly what I learned is to fight for the two hours we planned." In the time he had, he thinks he ran it as well as possible; trainees got about 40 minutes of self-work.
+- **[Inferred]** This matches the main improve point (4 respondents: rushed, no time for questions, couldn't finish the calendar analysis). The workshop was planned for two hours and shortened to fit the branch head talk ([slot-decisions](../02-schedule/slot-decisions.md#mon-3011)), so the cut came from the schedule, not the delivery.
+- **For next time:** lock the full two hours, and don't let a late external lock eat into it.
+
 ## Day 3 – Tue 1.12 (Miki)
 
 ### Mentoring content wasn't synced between the groups
