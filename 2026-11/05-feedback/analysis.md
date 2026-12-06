@@ -79,7 +79,7 @@ WLB isn't in the form: it was planned for 17:15 but didn't run on Monday, and mo
 **Improve**
 - **Center genealogy: the purpose and the link to the course weren't clear** (4). Hard to follow without background on the units and people mentioned, "a lot of numbers", "cumbersome" (3). Suggestions: tie it to command messages, show the processes, use a deck.
 - **Branch head: high-level, little to take away** (3).
-- **Ezran: more time** (4). It felt rushed, with no time for questions. **The phone/app exercise wasn't clear** (2).
+- **Ezran: more time** (4). It felt rushed, with no time for questions. **The phone/app exercise wasn't clear** (2). Ezran's response: the workshop was cut from the planned two hours, and trainees got about 40 minutes of self-work ([staff notes](staff-notes.md#time-management-workshop-ezran-the-speakers-response)).
 - **Koren: show how a change process looks in practice** (2). For example, ten minutes for each person to break down their own change.
 - **A heavy day of talks; more small-group processing** (2). "A heavy day full of lectures… spread the lectures across the week."
 
