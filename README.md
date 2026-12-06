@@ -20,6 +20,12 @@ What we taught, how the schedule was decided, and what trainees said, kept so th
 - `templates/` – reusable forms
 - `.claude/skills/` – Claude skills for running the course (picked up automatically when you work on this repo with Claude Code):
   - `lecturer-feedback-whatsapp` – feedback form responses → a WhatsApp message to a speaker
+  - `daily-feedback-analysis` – the day's form → scores CSV + keep/improve analysis
+  - `day-opening-brief` – today's feedback → tomorrow's skeleton, flags and day-opening points
+  - `schedule-snapshot` – export the planning sheet → per-group schedules, balance, slot decisions
+  - `schedule-to-calendar` – keep the sheet and the course calendar in sync (naming, colours, rules)
+  - `speaker-brief` – a WhatsApp brief to a guest speaker before their session
+  - `cohort-kickoff` – start a new cohort from the previous cohort's lessons
 - `tools/` – scripts:
   - `grid_to_group.py` – turns a sheet snapshot into one group's schedule
   - `balance.py` – talk vs interactive vs break minutes
