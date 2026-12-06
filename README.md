@@ -18,6 +18,8 @@ What we taught, how the schedule was decided, and what trainees said, kept so th
 ```
 
 - `templates/` – reusable forms
+- `.claude/skills/` – Claude skills for running the course (picked up automatically when you work on this repo with Claude Code):
+  - `lecturer-feedback-whatsapp` – feedback form responses → a WhatsApp message to a speaker
 - `tools/` – scripts:
   - `grid_to_group.py` – turns a sheet snapshot into one group's schedule
   - `balance.py` – talk vs interactive vs break minutes
